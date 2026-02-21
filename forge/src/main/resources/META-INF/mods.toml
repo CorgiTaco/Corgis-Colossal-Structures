@@ -1,25 +1,25 @@
 modLoader = "javafml"
 loaderVersion = "[52,)"
 issueTrackerURL = ""
-license = "Insert License Here"
+license = "All Rights Reserved"
 
 [[mods]]
-modId = "examplemod"
+modId = "corgiscolossalstructures"
 version = "${version}"
-displayName = "ExampleMod"
-authors = "Example Author"
+displayName = "Corgi's Colossal Structures"
+authors = "Corgi Taco"
 description = '''
 '''
 #logoFile = ""
 
-[[dependencies.examplemod]]
+[[dependencies.corgiscolossalstructures]]
 modId = "forge"
 mandatory = true
 versionRange = "[52.0,)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.examplemod]]
+[[dependencies.corgiscolossalstructures]]
 modId = "minecraft"
 mandatory = true
 versionRange = "[1.21.1]"

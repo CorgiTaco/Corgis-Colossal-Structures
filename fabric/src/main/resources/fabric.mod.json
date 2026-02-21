@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "examplemod",
+  "id": "corgiscolossalstructures",
   "version": "${version}",
-  "name": "Example Mod",
+  "name": "Corgi's Colossal Structures",
   "description": "This is an example description! Tell everyone what your mod is about!",
   "authors": [
     "Your Name Here"
@@ -12,19 +12,19 @@
     "sources": ""
   },
   "license": "Insert License Here",
-  "icon": "assets/examplemod/icon.png",
+  "icon": "assets/corgiscolossalstructures/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.examplemod.fabric.ExampleModFabric"
+      "dev.corgitaco.corgiscolossalstructures.fabric.CorgisColossalStructuresFabric"
     ],
     "fabric-datagen": [
-        "com.example.examplemod.fabric.datagen.FabricDatagen"
+      "dev.corgitaco.corgiscolossalstructures.fabric.datagen.FabricDatagen"
     ]
   },
   "mixins": [
-    "examplemod.mixins.json",
-    "examplemod-common.mixins.json"
+    "corgiscolossalstructures.mixins.json",
+    "corgiscolossalstructures-common.mixins.json"
   ],
   "depends": {
     "fabric": "*",
